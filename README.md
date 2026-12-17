@@ -2,6 +2,8 @@
 
 Landing page moderna para una billetera virtual y tarjeta financiera (**ATI**), desarrollada con **React** y **Vite**. Pensada como proyecto de portafolio frontend con diseño oscuro responsivo, componentes modulares, simulador interactivo de rendimientos y modal de solicitud de cuenta/tarjeta.
 
+**Demo en vivo (GitHub Pages):** [https://dylanlezcano1113-cloud.github.io/landing-page/](https://dylanlezcano1113-cloud.github.io/landing-page/)
+
 ## Funcionalidades
 
 - **Barra de navegación fija (`Navbar`):** Enlaces internos suaves hacia cada sección y botones de acción.
@@ -47,7 +49,7 @@ Landing page moderna para una billetera virtual y tarjeta financiera (**ATI**), 
 
 1. Clonar el repositorio:
    ```bash
-   git clone <URL_DEL_REPOSITORIO>
+   git clone https://github.com/dylanlezcano1113-cloud/landing-page.git
    cd landing-page
    ```
 
